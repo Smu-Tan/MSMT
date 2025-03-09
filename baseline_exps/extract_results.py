@@ -65,6 +65,18 @@ def main():
 
     # Sort columns based on the sorted language pairs
     df = df[sorted_language_pairs]
+    
+    # Calculate the average across all language pairs for each metric
+    df['avg'] = df.mean(axis=1)
+    
+    # Reorder columns to put 'avg' as the first column
+    cols = ['avg'] + sorted_language_pairs
+    df = df[cols]
+
+    # Format the output (4 decimal places)
+    pd.set_option('display.float_format', '{:.2f}'.format)
+    pd.set_option('display.max_columns', None)
+    pd.set_option('display.width', None)
 
     # Print DataFrame in a pretty format
     print(df)

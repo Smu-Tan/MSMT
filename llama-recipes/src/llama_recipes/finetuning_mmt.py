@@ -61,13 +61,24 @@ def setup_wandb(train_config, fsdp_config, **kwargs):
             "You are trying to use wandb which is not currently installed. "
             "Please install it using pip install wandb"
         )
+    is_main_process = True
+    if torch.distributed.is_initialized():
+        is_main_process = torch.distributed.get_rank() == 0
+    if not is_main_process:
+        os.environ["WANDB_MODE"] = "disabled"
+    
     from llama_recipes.configs import wandb_config as WANDB_CONFIG
     wandb_config = WANDB_CONFIG()
+    if "WANDB_PROJECT" in os.environ:
+        wandb_config.project = os.environ["WANDB_PROJECT"]
+    if "WANDB_RUN_NAME" in os.environ:
+        wandb_config.name = os.environ["WANDB_RUN_NAME"]
     update_config(wandb_config, **kwargs)
     init_dict = dataclasses.asdict(wandb_config)
     run = wandb.init(**init_dict)
-    run.config.update(train_config)
-    run.config.update(fsdp_config, allow_val_change=True)
+    if is_main_process:
+        run.config.update(train_config)
+        run.config.update(fsdp_config, allow_val_change=True)
     return run
 
 def main(**kwargs):

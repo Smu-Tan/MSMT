@@ -1,25 +1,29 @@
 #!/bin/bash
 
-#SBATCH --job-name=inference
-#SBATCH --mem=40G
-#SBATCH --cpus-per-task=4
+#SBATCH --job-name=gpt_mt
+#SBATCH --mem=32G
+#SBATCH --cpus-per-task=12
 #SBATCH --time=12:00:00
 #SBATCH --partition=gpu
-#SBATCH --gres=gpu:1
-
-#SBATCH --nodelist=ilps-cn119
+#SBATCH --gres=gpu:nvidia_rtx_a6000:1
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
 
 
 pwd
 source /home/stan1/anaconda3/bin/activate llama-recipes
 conda info --envs
 
-cd /ivi/ilps/datasets/crossconst-llm/llama-codebase
+HOME_DIR=/ivi/ilps/datasets/shaomu/MSMT/MSMT
+cd $HOME_DIR
 
-port=$(( RANDOM % (50002 - 30000 + 1 ) + 30000 ))
 
-export HF_DATASETS_CACHE="/ivi/ilps/datasets/crossconst-llm/CrossConST-LLM/.cache/datasets"
-export TRANSFORMERS_CACHE="/ivi/ilps/datasets/crossconst-llm/CrossConST-LLM/.cache/models"
+
+mkdir -p .cache/datasets
+mkdir -p .cache/models
+export WANDB_PROJECT=MSMT
+export HF_DATASETS_CACHE=.cache/datasets
+export TRANSFORMERS_CACHE=.cache/models
 
 
 convert_lang() {
@@ -37,8 +41,12 @@ convert_lang() {
 
 PROMPT=gpt-mt
 MODEL=haoranxu/ALMA-13B-Pretrain
-CKPT=experiments/ALMA-13B-Pretrain-PEFT-MT-${PROMPT}-4GPU
+EXP_DIR=baseline_exps/scripts/gpt_mt
+CKPT=$EXP_DIR/checkpoints/ALMA-13B-Pretrain-PEFT-MT-${PROMPT}-4GPU/step_271
 RESULT_FOLDER=${CKPT}/results
+LOG_DIR=$EXP_DIR/logs
+
+
 BEAM=5
 GEN_MAX_TOKENS=256
 BATCH_SIZE=4
@@ -53,7 +61,7 @@ for i in "${!PAIRS[@]}"; do
     SRC=${PAIR%-*}
     TGT=${PAIR#*-}
 
-    FOLDER=/ivi/ilps/datasets/crossconst-llm/CrossConST-LLM/dataset/experiment_alma/testset/wmt22/$SRC-$TGT
+    FOLDER=data/testset/wmt22/$SRC-$TGT
 
     SRC_SHORT=$(convert_lang "$SRC")
     TGT_SHORT=$(convert_lang "$TGT")
@@ -80,7 +88,7 @@ for i in "${!PAIRS[@]}"; do
     ## Calculate the COMET score
 #
     comet-score -s ${SRC_FILE} -t ${HPY_FILE} -r ${REF_FILE} \
-                --quiet --only_system --model_storage_path /ivi/ilps/datasets/crossconst-llm/CrossConST-LLM/.cache/comet_models \
+                --quiet --only_system --model_storage_path $TRANSFORMERS_CACHE \
                 --model Unbabel/wmt22-comet-da \
                 > ${RESULT_FOLDER}/$SRC_SHORT-$TGT_SHORT/${SRC_SHORT}-${TGT_SHORT}_wmt22_comet_da.txt
 

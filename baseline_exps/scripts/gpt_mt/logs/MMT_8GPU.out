@@ -1,0 +1,213 @@
+Warning: unknown parameter prompt_typeWarning: unknown parameter prompt_type
+
+Warning: unknown parameter data_pathWarning: unknown parameter data_path
+
+Warning: unknown parameter prompt_type
+Warning: unknown parameter data_path
+Warning: unknown parameter prompt_type
+Warning: unknown parameter data_path
+Warning: unknown parameter prompt_type
+Warning: unknown parameter data_path
+Warning: unknown parameter prompt_type
+Warning: unknown parameter data_path
+Warning: unknown parameter prompt_type
+Warning: unknown parameter data_path
+--> seed = 42
+--> seed = 42--> seed = 42--> seed = 42--> seed = 42
+--> seed = 42
+
+
+
+--> seed = 42
+Clearing GPU cache for all ranks
+--> Running with torch dist debug set to detail
+Warning: unknown parameter prompt_type
+Warning: unknown parameter data_path
+--> seed = 42
+trainable params: 12,124,160 || all params: 13,027,988,480 || trainable%: 0.0931
+--> Model haoranxu/ALMA-13B-Pretrain
+
+--> haoranxu/ALMA-13B-Pretrain has 13015.86432 Million params
+
+trainable params: 12,124,160 || all params: 13,027,988,480 || trainable%: 0.0931
+trainable params: 12,124,160 || all params: 13,027,988,480 || trainable%: 0.0931
+trainable params: 12,124,160 || all params: 13,027,988,480 || trainable%: 0.0931
+bFloat16 enabled for mixed precision - using bfSixteen policy
+trainable params: 12,124,160 || all params: 13,027,988,480 || trainable%: 0.0931
+trainable params: 12,124,160 || all params: 13,027,988,480 || trainable%: 0.0931
+trainable params: 12,124,160 || all params: 13,027,988,480 || trainable%: 0.0931
+trainable params: 12,124,160 || all params: 13,027,988,480 || trainable%: 0.0931
+--> applying fsdp activation checkpointing...
+
+
+print one training example:  Translate this from Chinese to English:
+Chinese: 入股的人清一色是贫困户，他们都把羊托管给合作社，年底能不能分红、卖上价，可都指望着他。
+English: The people who became shareholders were all poor households, and the sheep were all in trust to the cooperative, so everyone was counting on to deliver good dividends and sell the sheep at a good price.
+--> applying fsdp activation checkpointing...
+
+
+print one training example:  Translate this from Chinese to English:
+Chinese: 入股的人清一色是贫困户，他们都把羊托管给合作社，年底能不能分红、卖上价，可都指望着他。
+English: The people who became shareholders were all poor households, and the sheep were all in trust to the cooperative, so everyone was counting on to deliver good dividends and sell the sheep at a good price.
+--> applying fsdp activation checkpointing...
+--> applying fsdp activation checkpointing...
+--> applying fsdp activation checkpointing...
+--> applying fsdp activation checkpointing...
+
+
+print one training example:  Translate this from Chinese to English:
+Chinese: 入股的人清一色是贫困户，他们都把羊托管给合作社，年底能不能分红、卖上价，可都指望着他。
+English: The people who became shareholders were all poor households, and the sheep were all in trust to the cooperative, so everyone was counting on to deliver good dividends and sell the sheep at a good price.
+
+
+print one training example:  Translate this from Chinese to English:
+Chinese: 入股的人清一色是贫困户，他们都把羊托管给合作社，年底能不能分红、卖上价，可都指望着他。
+English: The people who became shareholders were all poor households, and the sheep were all in trust to the cooperative, so everyone was counting on to deliver good dividends and sell the sheep at a good price.
+
+
+print one training example:  Translate this from Chinese to English:
+Chinese: 入股的人清一色是贫困户，他们都把羊托管给合作社，年底能不能分红、卖上价，可都指望着他。
+English: The people who became shareholders were all poor households, and the sheep were all in trust to the cooperative, so everyone was counting on to deliver good dividends and sell the sheep at a good price.
+--> applying fsdp activation checkpointing...
+
+
+print one training example:  Translate this from Chinese to English:
+Chinese: 入股的人清一色是贫困户，他们都把羊托管给合作社，年底能不能分红、卖上价，可都指望着他。
+English: The people who became shareholders were all poor households, and the sheep were all in trust to the cooperative, so everyone was counting on to deliver good dividends and sell the sheep at a good price.
+--> applying fsdp activation checkpointing...
+
+
+print one training example:  Translate this from Chinese to English:
+Chinese: 入股的人清一色是贫困户，他们都把羊托管给合作社，年底能不能分红、卖上价，可都指望着他。
+English: The people who became shareholders were all poor households, and the sheep were all in trust to the cooperative, so everyone was counting on to deliver good dividends and sell the sheep at a good price.
+
+
+print one training example:  Translate this from Chinese to English:
+Chinese: 入股的人清一色是贫困户，他们都把羊托管给合作社，年底能不能分红、卖上价，可都指望着他。
+English: The people who became shareholders were all poor households, and the sheep were all in trust to the cooperative, so everyone was counting on to deliver good dividends and sell the sheep at a good price.
+---> found 66 truncated sentences for train set, ratio = 0.0006268401557602811.
+---> found 66 truncated sentences for train set, ratio = 0.0006268401557602811.
+--> Training Set Length = 105290
+--> Validation Set Length = 100
+---> found 66 truncated sentences for train set, ratio = 0.0006268401557602811.
+---> found 66 truncated sentences for train set, ratio = 0.0006268401557602811.
+---> found 66 truncated sentences for train set, ratio = 0.0006268401557602811.
+---> found 66 truncated sentences for train set, ratio = 0.0006268401557602811.
+---> found 66 truncated sentences for train set, ratio = 0.0006268401557602811.
+---> found 66 truncated sentences for train set, ratio = 0.0006268401557602811.
+--> Num of Validation Set Batches loaded = 12
+num_training_steps (LR scheduler) = steps_per_epoch / accum steps * max_epochs
+                                  = num_samples / (world_size*bs) / accum steps * max_epochs
+                                  = 105290 / 384 / 1 * 1
+num_training_steps (LR scheduler) = 274.0
+num_warmup_steps (LR scheduler) = 2
+--> Num of Validation Set Batches loaded = 12
+num_training_steps (LR scheduler) = steps_per_epoch / accum steps * max_epochs
+                                  = num_samples / (world_size*bs) / accum steps * max_epochs
+                                  = 105290 / 384 / 1 * 1
+num_training_steps (LR scheduler) = 274.0
+num_warmup_steps (LR scheduler) = 2
+--> Num of Validation Set Batches loaded = 12
+--> Num of Validation Set Batches loaded = 12
+num_training_steps (LR scheduler) = steps_per_epoch / accum steps * max_epochs
+                                  = num_samples / (world_size*bs) / accum steps * max_epochs
+                                  = 105290 / 384 / 1 * 1
+num_training_steps (LR scheduler) = 274.0
+num_warmup_steps (LR scheduler) = 2
+num_training_steps (LR scheduler) = steps_per_epoch / accum steps * max_epochs
+                                  = num_samples / (world_size*bs) / accum steps * max_epochs
+                                  = 105290 / 384 / 1 * 1
+num_training_steps (LR scheduler) = 274.0
+num_warmup_steps (LR scheduler) = 2
+--> Num of Validation Set Batches loaded = 12
+num_training_steps (LR scheduler) = steps_per_epoch / accum steps * max_epochs
+                                  = num_samples / (world_size*bs) / accum steps * max_epochs
+                                  = 105290 / 384 / 1 * 1
+num_training_steps (LR scheduler) = 274.0
+num_warmup_steps (LR scheduler) = 2
+--> Num of Validation Set Batches loaded = 12
+num_training_steps (LR scheduler) = steps_per_epoch / accum steps * max_epochs
+                                  = num_samples / (world_size*bs) / accum steps * max_epochs
+                                  = 105290 / 384 / 1 * 1
+num_training_steps (LR scheduler) = 274.0
+num_warmup_steps (LR scheduler) = 2
+evaluate_and_save_step = total_length * evaluate_and_save_ratio
+                       = 274 * 0.25
+                       = 68
+--> Num of Validation Set Batches loaded = 12
+num_training_steps (LR scheduler) = steps_per_epoch / accum steps * max_epochs
+                                  = num_samples / (world_size*bs) / accum steps * max_epochs
+                                  = 105290 / 384 / 1 * 1
+num_training_steps (LR scheduler) = 274.0
+num_warmup_steps (LR scheduler) = 2
+--> Num of Validation Set Batches loaded = 12
+num_training_steps (LR scheduler) = steps_per_epoch / accum steps * max_epochs
+                                  = num_samples / (world_size*bs) / accum steps * max_epochs
+                                  = 105290 / 384 / 1 * 1
+num_training_steps (LR scheduler) = 274.0
+num_warmup_steps (LR scheduler) = 2
+
+
+ eval_ppl=tensor(2.0331, device='cuda:0') eval_epoch_loss=tensor(0.7096, device='cuda:0')
+we are about to save the PEFT modules
+peft checkpoint saved for epoch 1 step 67 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_67
+peft checkpoint saved for epoch 1 step 67 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_67
+peft checkpoint saved for epoch 1 step 67 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_67
+peft checkpoint saved for epoch 1 step 67 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_67
+peft checkpoint saved for epoch 1 step 67 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_67
+peft checkpoint saved for epoch 1 step 67 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_67
+peft checkpoint saved for epoch 1 step 67 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_67
+peft checkpoint saved for epoch 1 step 67 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_67
+PEFT modules are saved in baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU directory
+best eval loss on epoch 1 is 0.7095654010772705
+
+
+ eval_ppl=tensor(1.9872, device='cuda:0') eval_epoch_loss=tensor(0.6867, device='cuda:0')
+we are about to save the PEFT modules
+peft checkpoint saved for epoch 1 step 135 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_135
+peft checkpoint saved for epoch 1 step 135 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_135
+peft checkpoint saved for epoch 1 step 135 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_135
+peft checkpoint saved for epoch 1 step 135 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_135
+peft checkpoint saved for epoch 1 step 135 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_135
+peft checkpoint saved for epoch 1 step 135 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_135
+peft checkpoint saved for epoch 1 step 135 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_135
+peft checkpoint saved for epoch 1 step 135 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_135
+PEFT modules are saved in baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU directory
+best eval loss on epoch 1 is 0.6867431402206421
+
+
+ eval_ppl=tensor(1.9762, device='cuda:0') eval_epoch_loss=tensor(0.6812, device='cuda:0')
+we are about to save the PEFT modules
+peft checkpoint saved for epoch 1 step 203 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_203
+peft checkpoint saved for epoch 1 step 203 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_203
+peft checkpoint saved for epoch 1 step 203 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_203
+peft checkpoint saved for epoch 1 step 203 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_203
+peft checkpoint saved for epoch 1 step 203 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_203
+peft checkpoint saved for epoch 1 step 203 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_203
+peft checkpoint saved for epoch 1 step 203 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_203
+peft checkpoint saved for epoch 1 step 203 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_203
+PEFT modules are saved in baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU directory
+best eval loss on epoch 1 is 0.6811630725860596
+
+
+ eval_ppl=tensor(1.9724, device='cuda:0') eval_epoch_loss=tensor(0.6792, device='cuda:0')
+we are about to save the PEFT modules
+peft checkpoint saved for epoch 1 step 271 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_271
+peft checkpoint saved for epoch 1 step 271 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_271
+peft checkpoint saved for epoch 1 step 271 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_271
+peft checkpoint saved for epoch 1 step 271 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_271
+peft checkpoint saved for epoch 1 step 271 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_271
+peft checkpoint saved for epoch 1 step 271 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_271
+peft checkpoint saved for epoch 1 step 271 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_271
+peft checkpoint saved for epoch 1 step 271 at baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_271
+PEFT modules are saved in baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU directory
+best eval loss on epoch 1 is 0.6792284250259399
+Max CUDA memory allocated was 24 GB
+Max CUDA memory reserved was 31 GB
+Peak active CUDA memory was 25 GB
+CUDA Malloc retries : 0
+CPU Total Peak Memory consumed during the train (max): 50 GB
+
+
+ eval_ppl=tensor(1.9731, device='cuda:0') eval_epoch_loss=tensor(0.6796, device='cuda:0')
+Stop Training! Early Stopping found valid loss havnt improved in past 1 runs.
