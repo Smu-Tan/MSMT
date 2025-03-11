@@ -1,1 +1,0 @@
-baseline_exps/scripts/gpt_mt/checkpoints/ALMA-13B-Pretrain-PEFT-MT-gpt-mt-4GPU/step_271/results/ru-zh/ru-zh.hyp	score: 0.8380
