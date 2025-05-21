@@ -1,0 +1,1 @@
+/ivi/ilps/datasets/crossconst-llm/mp_exps/checkpoints_new/MP4-PEFT-2GPUS-ALMA13B/results/sup/ru-en/ru-en.hyp	score: 0.8414

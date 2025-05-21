@@ -1,0 +1,1 @@
+/ivi/ilps/datasets/crossconst-llm/mp_exps/checkpoints_m2m/MP4-M2M-V2-PEFT-2GPUS-ALMA13B/results/zs_15langs/ru-zh/ru-zh.hyp	score: 0.8453

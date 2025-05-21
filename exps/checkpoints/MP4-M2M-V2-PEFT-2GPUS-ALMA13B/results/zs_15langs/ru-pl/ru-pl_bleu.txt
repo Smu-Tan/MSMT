@@ -1,0 +1,12 @@
+{
+ "name": "BLEU",
+ "score": 14.6,
+ "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.4.3",
+ "verbose_score": "42.6/18.7/10.1/5.7 (BP = 0.997 ratio = 0.997 hyp_len = 22459 ref_len = 22520)",
+ "nrefs": "1",
+ "case": "mixed",
+ "eff": "no",
+ "tok": "13a",
+ "smooth": "exp",
+ "version": "2.4.3"
+}
